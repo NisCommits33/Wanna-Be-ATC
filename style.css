@@ -1,0 +1,15 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    overflow: hidden; /* Prevent scrollbars */
+    font-family: 'Consolas', 'Courier New', monospace; /* Radar font */
+}
+
+#radar-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
